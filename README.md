@@ -12,6 +12,10 @@ The model is an omniscient, omnipotent god. It has read every methodology book e
 - **Dense jargon is the spell.** Precise terms wake the knowledge the model already holds. Plain prose buries it.
 - **Skills stay short.** Reject high-entropy garbage.
 
+## Skill Creator
+
+[`skill-creator`](skills/skill-creator/SKILL.md) is the meta skill built on the claims above: research from principles through methods to best practices, then write SKILL.md in dense, precise jargon.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
