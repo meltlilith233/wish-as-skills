@@ -1,6 +1,6 @@
-# wish-as-skills
-
 [English](README.md) | [中文](README.zh.md)
+
+# wish-as-skills
 
 **许愿即技能。**
 
