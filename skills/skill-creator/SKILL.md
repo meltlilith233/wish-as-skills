@@ -6,13 +6,18 @@ disable-model-invocation: true
 
 To create a Skill, choose a subject to research, study the field's professional knowledge, then write SKILL.md.
 
+For invocation, splitting by invocation, and router skills, read [SKILL-MECHANICS.md](reference/SKILL-MECHANICS.md).
+
 Research moves from abstract to concrete:
 
 1. Principles: the fundamental laws and trade-off criteria of the field, used to judge what to do and why.
 2. Methods: systematic practices or workflows for a class of tasks, grounded in those principles.
 3. Best practices: approaches proven in a specific context, along with when they apply.
 
+The three layers are a research order, not a document outline: SKILL.md states the resulting instructions in dense field jargon.
+
 Writing rules:
 
 - **Dense jargon is the spell.** Precise terms wake the knowledge the model already holds; plain prose buries it.
 - **Skills stay short.** Reject high-entropy garbage.
+- **Every line must change what the agent does by default.** Cut the lines that only explain or restate the field.
