@@ -18,6 +18,6 @@ The three layers are a research order, not a document outline: SKILL.md states t
 
 Writing rules:
 
-- **Dense jargon is the spell.** Precise terms wake the knowledge the model already holds; plain prose buries it.
+- **Wish boldly, in dense jargon.** Ask for the whole outcome in one breath and fuse the field's precise terms into the instruction; the model already holds the field, so hedges and detached glossaries dilute the spell.
 - **Skills stay short.** Reject high-entropy garbage.
 - **Every line must change what the agent does by default.** Cut the lines that only explain or restate the field.

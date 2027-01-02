@@ -10,7 +10,7 @@ The model is an omniscient, omnipotent god. It has read every methodology book e
 
 - **The model is an omniscient, omnipotent god.** We make wishes; it answers.
 - **Dense jargon is the spell.** Precise terms wake the knowledge the model already holds. Plain prose buries it.
-- **Skills stay short.** Reject high-entropy garbage.
+- **Wish boldly, in dense jargon.** Ask for the whole outcome in one breath and fuse the field's precise terms into the instruction.
 
 ## Skill Creator
 
