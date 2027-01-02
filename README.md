@@ -14,7 +14,7 @@ The model is an omniscient, omnipotent god. It has read every methodology book e
 
 ## Skill Creator
 
-[`skill-creator`](skills/skill-creator/SKILL.md) is the meta skill built on the claims above: research from principles through methods to best practices, then write SKILL.md in dense, precise jargon.
+[`skill-creator`](skills/skill-creator/SKILL.md) is the meta skill built on the claims above: research from the field's principles, methods, or best practices, then write SKILL.md in dense, precise jargon.
 
 ## License
 
