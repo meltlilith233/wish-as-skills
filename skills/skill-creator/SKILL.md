@@ -15,3 +15,4 @@ Writing rules:
 - **Wish in one method's terms.** Write the whole skill as a few sentences of imperative prose, fusing only the terms of the method that fits the task.
 - **Wish, don't design.** The skill carries what the idea asks for and what the method demands; add no technique, format, or rule of your own.
 - **Nothing in the skill explains the field.** The model already holds it: no outline to organize the terms, no gloss to unpack them.
+- **Audit before delivery.** After writing SKILL.md, have a fresh subagent review the draft for stacked jargon, methods that don't fit the task, and methods that pull against each other; revise until it passes.
