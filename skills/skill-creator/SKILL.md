@@ -12,5 +12,6 @@ A field usually has principles, methods, or best practices; research settles whi
 
 Writing rules:
 
-- **Wish in one method's terms.** Write the whole skill in one breath, a single paragraph of imperative prose, fusing only the terms of the method that fits the task; every constraint is the method's own.
+- **Wish in one method's terms.** Write the whole skill as a few sentences of imperative prose, fusing only the terms of the method that fits the task.
+- **Wish, don't design.** The skill carries what the idea asks for and what the method demands; add no technique, format, or rule of your own.
 - **Nothing in the skill explains the field.** The model already holds it: no outline to organize the terms, no gloss to unpack them.
